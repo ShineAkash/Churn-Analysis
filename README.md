@@ -1,4 +1,4 @@
-# 📊 You Learn – Churn Analysis & Customer Intelligence
+# 📊 Churn Analysis & Customer Intelligence
 
 Portfolio-ready project applicable to **E-commerce, SaaS, Fintech, Adtech**, and **Streaming/OTT** industries.
 
@@ -207,6 +207,6 @@ This project is for educational and portfolio purposes. Feel free to fork, learn
 ## 👤 Author
 
 **Akash**
-- Project: You Learn – Churn Analysis & Customer Intelligence
+- Project: Churn Analysis & Customer Intelligence
 - Course: Data Analytics Project
 - Tools: Python · Pandas · NumPy · Seaborn · SQLite
